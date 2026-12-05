@@ -15,6 +15,14 @@ The package supports:
 - Qiskit state preparation, Grover amplification checks, and Aer simulation;
 - opt-in IBM Quantum preview and execution with a mandatory confirmation flag.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Getting started** · [Installation](#installation) · [Python interface](#python-interface) · [CSV and command-line interface](#csv-and-command-line-interface)
+- **Evidence and limitations** · [IBM Quantum safety guard](#ibm-quantum-safety-guard) · [Interpretation limits](#interpretation-limits) · [Reproducible development](#reproducible-development)
+- **License and citation** · [License and citation](#license-and-citation)
+<!-- readme-navigation:end -->
+
 ## Installation
 
 Core estimators require only NumPy:
